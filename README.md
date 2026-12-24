@@ -1,16 +1,16 @@
 # Arduino Projects 🤖
 
-A collection of Arduino-based projects, practical implementations, and hardware experiments developed to strengthen my understanding of embedded systems, electronics, microcontroller programming, and hardware-software integration.
+A collection of Arduino projects, practical implementations, and hardware experiments developed to strengthen my understanding of **embedded systems, electronics, microcontroller programming, and hardware-software integration**.
 
-This repository documents my journey of learning **Arduino programming**, starting with fundamental concepts and gradually progressing towards sensor interfacing, actuator control, automation, and robotics through hands-on experimentation.
+This repository documents my journey of learning Arduino programming, starting with fundamental concepts and gradually progressing towards sensor interfacing, actuator control, automation, and robotics through hands-on experimentation.
 
 ## 📌 About the Repository
 
 This repository contains beginner-friendly Arduino projects covering essential concepts, including:
 
 - Arduino Fundamentals
-- Digital Input and Output
 - Variables and Data Types
+- Digital Input and Output
 - Conditional Statements
 - Loops and Iterations
 - LED Control and Blinking Patterns
@@ -24,22 +24,24 @@ This repository contains beginner-friendly Arduino projects covering essential c
 ## 📂 Repository Structure
 
 ```text
-Arduino-Projects/
+Arduino-projects/
 │
 ├── README.md
+├── Sequential_LED/
+│   └── Sequential_LED.ino
 │
-└── 01-LED-Blink/
-    └── Sequential_LED/
-        └── Sequential_LED.ino
+└── LED_Blink_Counter/
+    └── LED_Blink_Counter.ino
 ```
 
-*The repository structure will be updated as new projects and experiments are added.*
+*The repository structure will evolve as new projects and experiments are added.*
 
 ## 🚀 Projects & Implementations
 
 | No. | Project | Description | Concepts Used |
 |:---:|---|---|---|
-| 01 | [Sequential LED Blinking](01-LED-Blink/Sequential_LED/Sequential_LED.ino) | Controls three LEDs connected to different digital pins, making them blink sequentially at different intervals. | Digital Output, pinMode(), digitalWrite(), delay() |
+| 01 | Sequential LED Blinking | Controls three LEDs and makes them blink one after another at different intervals. | Digital Output, pinMode(), digitalWrite(), delay() |
+| 02 | LED Blink Counter | Controls the number of times three LEDs blink using variables and for loops. | Variables, Global Scope, for Loops, Digital Output |
 
 ## 🛠️ Technologies & Tools
 
@@ -58,18 +60,18 @@ Arduino-Projects/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Reinblight/Arduino-Projects.git
+git clone https://github.com/Reinblight/Arduino-projects.git
 ```
 
 ### 2. Navigate to the Project Directory
 
 ```bash
-cd Arduino-Projects
+cd Arduino-projects
 ```
 
 ### 3. Open an Arduino Project
 
-Navigate to the desired project folder and open its `.ino` file using the Arduino IDE.
+Navigate to the desired project folder and open its `.ino` file using Arduino IDE.
 
 ### 4. Configure the Arduino Board
 
@@ -90,17 +92,19 @@ Follow the same process for other projects by opening their respective `.ino` fi
 - Learn digital and analog input/output operations.
 - Understand the interaction between software and electronic hardware.
 - Gain practical experience with sensors and actuators.
-- Develop problem-solving skills through hardware experimentation.
-- Explore embedded systems and basic automation.
+- Improve logical thinking through hardware-based problem solving.
+- Explore embedded systems and automation.
 - Build a foundation for robotics and intelligent physical systems.
 
 ## 📈 Future Roadmap
 
 Planned additions include:
 
-- [ ] LED Patterns and Control Systems
-- [ ] Variables, Loops and Functions
+- [x] Basic LED Control
+- [x] Sequential LED Blinking
+- [x] Variable-Controlled LED Blinking
 - [ ] Push Button and Switch Interfacing
+- [ ] Variables, Loops and Functions
 - [ ] Potentiometers and Analog Inputs
 - [ ] PWM and Signal Control
 - [ ] Ultrasonic Distance Sensor
@@ -124,7 +128,7 @@ Feel free to explore the projects and share your thoughts!
 **Reinblight**
 
 - GitHub: [@Reinblight](https://github.com/Reinblight)
-- Repository: [Arduino Projects](https://github.com/Reinblight/Arduino-Projects)
+- Repository: [Arduino Projects](https://github.com/Reinblight/Arduino-projects)
 
 ---
 
