@@ -2,7 +2,7 @@
 
 A hands-on collection of Arduino sketches and electronics experiments by **Reinblight**.
 
-This repository documents my journey into **embedded systems, microcontrollers, and hardware-software integration**—starting with simple LED circuits and gradually building towards sensors, actuators, automation, and robotics.
+This repository documents my journey into **embedded systems, microcontrollers, and hardware-software integration**—starting with basic LED circuits and gradually progressing towards digital logic, sensors, actuators, automation, and robotics.
 
 The goal is to learn by building, testing, making mistakes, and improving one project at a time.
 
@@ -15,15 +15,17 @@ The projects currently focus on Arduino fundamentals:
 - Using `delay()` to create timing patterns
 - Working with variables and global variables
 - Repeating operations using `for` loops
-- Building simple LED sequences and blink patterns
+- Controlling multiple LEDs
+- Understanding binary number representation through digital outputs
 
 ## Projects
 
 | # | Project | Description | Concepts |
 |:--:|---|---|---|
-| 01 | **LED Blinking** | Blinks an LED connected to pin 12 at one-second intervals. | Digital output, timing |
-| 02 | **Sequential LED Blinking** | Controls three LEDs on pins 13, 12, and 11 sequentially with different delay intervals. | Multiple outputs, sequencing |
-| 03 | **LED Blink Counter** | Blinks three LEDs a specified number of times using variables and separate `for` loops. | Variables, global scope, loops |
+| 01 | **LED Blinking** | Blinks an LED at regular intervals. | Digital output, timing |
+| 02 | **Sequential LED Blinking** | Controls three LEDs sequentially with different delay intervals. | Multiple outputs, sequencing |
+| 03 | **LED Blink Counter** | Blinks LEDs a specified number of times using variables and `for` loops. | Variables, global scope, loops |
+| 04 | **Binary LED Counter** | Uses four LEDs to display binary numbers from 0 to 15. | Binary representation, digital logic, bit positions |
 
 ## Repository Structure
 
@@ -32,7 +34,8 @@ Arduino-projects/
 ├── README.md
 ├── LED_Blinking.ino.ino
 ├── Sequential_LED_blink.ino.ino
-└── LED_Blink_Counter.ino.ino
+├── LED_Blink_Counter.ino.ino
+└── Binary_LED_Counter.ino
 ```
 
 ## Hardware Used
@@ -54,7 +57,7 @@ Arduino-projects/
    git clone https://github.com/Reinblight/Arduino-projects.git
    ```
 
-2. Open any sketch in Arduino IDE.
+2. Open a sketch in Arduino IDE.
 3. Connect your Arduino board.
 4. Select the correct board under **Tools → Board**.
 5. Select the correct port under **Tools → Port**.
@@ -65,6 +68,7 @@ Arduino-projects/
 - [x] Basic LED blinking
 - [x] Sequential LED patterns
 - [x] Variable-controlled blink counter
+- [x] 4-bit binary LED counter
 - [ ] Push-button controlled LED
 - [ ] Traffic light simulation
 - [ ] Potentiometer and analog input
